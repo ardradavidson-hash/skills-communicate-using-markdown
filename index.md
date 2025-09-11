@@ -4,5 +4,9 @@
 ``` javascript
 var myVar = "Markdown is an easy language!";
 ```
+- [ ] Set up Github
+- [ ] Learn Markdown
+- [ ] Outline my portfolio
+
 
 
